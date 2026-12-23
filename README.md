@@ -1,11 +1,10 @@
-# Samsung Keyboard for non-Samsung phones (Android 17)
+# KeyboardPort
 
-Samsung Keyboard, Keys Cafe and Theme Park for phones that are not made by Samsung, with the clipboard, Keys Cafe and privacy problems of the original port fixed.
+A One UI style keyboard for phones that are not made by Samsung, together with its two add-on apps, Keys Cafe and Theme Park. Built for Android 17.
 
-**Fixes and Android 17 build by Essam.**
-Based on the original port by [Tsifrokayf](https://github.com/Tsifrokayf/samsung-keyboard-port).
+**KeyboardPort is an unofficial port of Samsung's keyboard apps. Fixes and Android 17 build by Essam**, based on the original port by [Tsifrokayf](https://github.com/Tsifrokayf/samsung-keyboard-port). It is not made, endorsed or supported by Samsung. The apps keep their own names on the phone, so the keyboard shows up there as "Samsung Keyboard".
 
-All three apps install and run on Android 17 (Honor Win2, MagicOS 11). No root needed.
+The clipboard, Keys Cafe and privacy problems of the original port are fixed. All three apps install and run on Android 17 (Honor Win2, MagicOS 11). No root needed.
 
 > **What was tested where:** the port is in daily use on that phone. Two things in this release are new and were tested on an emulator with a work profile only: the larger clipboard and the work profile sync. They are **not yet confirmed on a phone**. If you try them, please open an issue and say how it went.
 
@@ -15,11 +14,11 @@ Get the APKs from the [latest release](../../releases/latest).
 
 | App | File | Version | Changed since the last release (v2) |
 |---|---|---|---|
-| Samsung Keyboard | `SamsungKeyboard-port-v5.apk` | 5.9.40.48 | Yes |
+| Samsung Keyboard | `KeyboardPort-5.9.40.48-v5.apk` | 5.9.40.48 | Yes |
 | Keys Cafe | `KeysCafe-port-v2.apk` | 1.7.00.13 | No, same file |
 | Theme Park | `ThemePark-port-v2.apk` | 1.1.02.2 | No, same file |
 
-**Already on version 2?** Install only the new Samsung Keyboard over the old one. It has the same signing key, so your settings, learned words and clipboard stay. If the keyboard does not show up right after the update, switch to another keyboard and back once.
+**Already on version 2?** Install only the keyboard file from this release over the old one. It is the same app with the same signing key, so your settings, learned words and clipboard stay. If the keyboard does not show up right after the update, switch to another keyboard and back once.
 
 ## Screenshots
 
@@ -117,4 +116,4 @@ Thank you!
 
 ## Disclaimer
 
-Unofficial. These are modified builds of Samsung apps, signed with a private key, not Samsung's. Not affiliated with or endorsed by Samsung. Use at your own risk.
+Unofficial. These are modified builds of Samsung apps, signed with a private key, not Samsung's. "Samsung", "Galaxy" and "One UI" are trademarks of Samsung Electronics; they are used here only to say what this port is based on. Not affiliated with or endorsed by Samsung. Use at your own risk.
